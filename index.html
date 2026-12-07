@@ -26,7 +26,30 @@
     <nav id="tabbar" class="tabbar"></nav>
   </div>
 </div>
-<button id="install" class="install" data-install hidden>أضف التطبيق على شاشتك</button>
-<script src="assets/js/main.js?v=2"></script>
+<div id="install" class="install-card" hidden>
+  <button class="install-card__go" data-install type="button">أضف التطبيق على شاشتك</button>
+  <button class="install-card__x" id="install-x" type="button" aria-label="إغلاق">&#10005;</button>
+</div>
+<style>
+  .install-card { position: fixed; inset-inline: 12px; bottom: calc(var(--tab-h, 64px) + 10px); z-index: 60; display: flex; align-items: center; gap: 6px; padding: 8px 10px 8px 8px; border-radius: 16px; background: #fff; border: 1px solid var(--line, #E3EFE7); box-shadow: 0 8px 22px rgba(13, 90, 53, .14); }
+  body.is-land .install-card, body.is-login .install-card { bottom: 14px; }
+  .install-card[hidden] { display: none; }
+  .install-card__go { flex: 1; text-align: right; font: inherit; font-size: 13px; font-weight: 700; color: var(--g-700, #0D5A35); background: none; border: 0; padding: 6px 4px; }
+  .install-card__x { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 0; background: var(--mint-50, #F1F8F3); color: var(--muted-2, #7A8C81); font-size: 12px; line-height: 1; }
+</style>
+<script>
+  (function () {
+    var el = document.getElementById('install');
+    if (!el) return;
+    var timer;
+    function hide() { el.hidden = true; clearTimeout(timer); }
+    var x = document.getElementById('install-x');
+    if (x) x.addEventListener('click', function (e) { e.stopPropagation(); hide(); });
+    new MutationObserver(function () {
+      if (!el.hidden) { clearTimeout(timer); timer = setTimeout(hide, 7000); }
+    }).observe(el, { attributes: true, attributeFilter: ['hidden'] });
+  })();
+</script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
