@@ -8,7 +8,7 @@ const ASSETS = [
   './assets/js/dashboard.js', './assets/js/app.js',
   './assets/fonts/cairo-arabic.woff2', './assets/fonts/cairo-latin.woff2',
   './assets/img/logo-horizontal.png', './assets/img/logo-mark-white.png',
-  './assets/img/center-garden.jpg', './assets/img/center-street.jpg',
+  './assets/img/assets/img/center-garden.jpg', './assets/img/center-street.jpg',
   './assets/img/room-twin.jpg', './assets/img/room-living.jpg',
   './assets/img/room-sitting.jpg', './assets/img/room-vip.jpg', './assets/img/room-bedroom.jpg'
 ];
