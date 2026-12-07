@@ -177,7 +177,7 @@
 
       <div class="section-head"><h2>من جوه المركز</h2><span class="eyebrow">صور المكان</span></div>
       <div class="gallery reveal">
-        <figure><img src="assets/img/center-garden.jpg" alt=""><figcaption>الحديقة</figcaption></figure>
+        <figure><img src="assets/img/assets/img/center-garden.jpg" alt=""><figcaption>الحديقة</figcaption></figure>
         <figure><img src="assets/img/room-twin.jpg" alt=""><figcaption>غرفة مزدوجة</figcaption></figure>
         <figure><img src="assets/img/room-living.jpg" alt=""><figcaption>صالة الجلوس</figcaption></figure>
         <figure><img src="assets/img/room-vip.jpg" alt=""><figcaption>قسم VIP</figcaption></figure>
