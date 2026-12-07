@@ -160,6 +160,21 @@
         <p style="font-size:14px;line-height:1.9;color:var(--ink-2)">${esc(D.center.about)}</p>
       </section>
 
+      <section class="card reveal">
+        <div class="card-head"><h3>المواعيد والحجز</h3><span class="eyebrow">من المركز</span></div>
+        <div class="stack">
+          ${D.center.visits.map((v) => `
+            <div class="row">
+              <div class="row__ic">${icon(v.icon)}</div>
+              <div class="row__b">
+                <div class="row__t" style="font-size:13.5px;line-height:1.6;text-wrap:balance">${esc(v.t)}</div>
+                ${v.s ? `<div class="row__s">${esc(v.s)}</div>` : ''}
+              </div>
+            </div>`).join('')}
+        </div>
+        <a class="btn btn--primary btn--block" style="margin-top:12px" href="tel:${D.center.phones[0]}">${icon('phone')} احجز دلوقتي</a>
+      </section>
+
       <div class="section-head"><h2>من جوه المركز</h2><span class="eyebrow">صور المكان</span></div>
       <div class="gallery reveal">
         <figure><img src="assets/img/center-garden.jpg" alt=""><figcaption>الحديقة</figcaption></figure>
