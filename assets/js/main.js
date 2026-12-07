@@ -1,3 +1,13 @@
+/* GoatCounter — private, cookie-free visit statistics */
+(function () {
+  if (window.goatcounter && window.goatcounter.count) return;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://gc.zgo.at/count.js';
+  s.setAttribute('data-goatcounter', 'https://esam97147.goatcounter.com/count');
+  document.head.appendChild(s);
+})();
+
 /* ==========================================================================
    صناع الأمل — نظام الإدارة
    UI kit: icons, small helpers, charts, reveal, toast, sheet.
