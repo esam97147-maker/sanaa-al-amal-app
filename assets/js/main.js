@@ -295,7 +295,7 @@
   CENTER.tagline = 'رعاية نفسية وعلاج إدمان، في مكان بيشبه البيت.';
   CENTER.about = 'مركز صناع الأمل للطب النفسي وعلاج الإدمان بيقدّم رعاية للمرضى في فيلا مستقلة، بغرف فردية ومزدوجة، وقسم VIP، ومساحات للجلوس والحديقة. الفريق الطبي بيتابع كل حالة على حدة، من التقييم الأول لحد برنامج المتابعة بعد الخروج.';
   CENTER.photos = [
-    { src: 'assets/img/center-garden.jpg', cap: 'الحديقة' },
+    { src: 'assets/img/assets/img/center-garden.jpg', cap: 'الحديقة' },
     { src: 'assets/img/room-twin.jpg', cap: 'غرفة مزدوجة' },
     { src: 'assets/img/room-living.jpg', cap: 'صالة الجلوس' },
     { src: 'assets/img/room-vip.jpg', cap: 'قسم VIP' },
@@ -945,7 +945,7 @@
       </header>
 
       <section class="land-hero">
-        <img class="land-hero__img" src="assets/img/center-garden.jpg" alt="مركز صناع الأمل">
+        <img class="land-hero__img" src="assets/img/assets/img/center-garden.jpg" alt="مركز صناع الأمل">
         <div class="land-hero__in">
           <h1 class="land-hero__t">${esc(D.CENTER.full)}</h1>
           <p class="land-hero__s">${esc(D.CENTER.tagline)}</p>
