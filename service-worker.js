@@ -1,5 +1,5 @@
 /* صناع الأمل — offline cache */
-const CACHE = 'sanaa-staff-v3';
+const CACHE = 'sanaa-staff-v4';
 const ASSETS = [
   './', 'index.html', 'site.webmanifest',
   'assets/css/main.css',
@@ -20,6 +20,15 @@ self.addEventListener('activate', (e) => {
 });
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
+  // صفحات HTML: من الشبكة الأول عشان التحديثات تبان فورًا، ولو مفيش نت نرجع للكاش
+  if (e.request.mode === 'navigate') {
+    e.respondWith(fetch(e.request).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put('index.html', copy)).catch(() => {});
+      return res;
+    }).catch(() => caches.match('index.html')));
+    return;
+  }
   e.respondWith(
     caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
       const copy = res.clone();
