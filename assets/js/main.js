@@ -1,5 +1,5 @@
 /* ==========================================================================
-   صناع الأمل · رفيق التعافي
+   صناع الأمل — نظام الإدارة
    UI kit: icons, small helpers, charts, reveal, toast, sheet.
    ========================================================================== */
 
@@ -530,7 +530,7 @@
     <div class="login">
       <div class="login__card">
         <img class="login__logo" src="assets/img/logo-horizontal.png" alt="صناع الأمل">
-        <h1 class="login__t">نظام إدارة المركز</h1>
+        <h1 class="login__t">نظام الإدارة</h1>
         <p class="login__s">لوحة الفريق الطبي والإداري</p>
 
         <form class="stack" data-form="login">
