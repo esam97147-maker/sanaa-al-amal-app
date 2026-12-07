@@ -89,7 +89,7 @@
     return `
     <div class="home">
       <section class="hero home__hero reveal">
-        <img class="hero__img" src="assets/img/center-garden.jpg" alt="حديقة مركز صناع الأمل">
+        <img class="hero__img" src="assets/img/assets/img/center-garden.jpg" alt="حديقة مركز صناع الأمل">
         <div class="hero__scrim"></div>
         <div class="hero__in">
           <div class="hero__brand">
